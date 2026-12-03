@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Sites for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612030600)</title>
+      <pubDate>Thu, 03 Dec 2026 06:03:08 +0000</pubDate>
+      <sparkle:version>202612030600</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One sign-in for the SRG+ apps: signed in to another SRG+ app on this Mac? Tap "Continue as …" and confirm with Touch ID, no code.
+- On a new Mac, one tap sends the code to the email or phone you used before.
+- The sign-in fields stay at the top, even in a small window.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-sites-macos/releases/latest/download/SRG-Plus-Sites.dmg" type="application/octet-stream" sparkle:edSignature="n4HveRGpz0CO35ECUGOV1YDBarv85geNuc1VmnFtV9j42m1oevLWRV2JS1MB92Et77B8BUEmCY2OWuzpDF9JDA==" length="7210924" />
+    </item>
+    <item>
       <title>0.3.3 (202611210958)</title>
       <pubDate>Sat, 21 Nov 2026 10:01:01 +0000</pubDate>
       <sparkle:version>202611210958</sparkle:version>
