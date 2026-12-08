@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Sites for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>1.0 (202612081945)</title>
+      <pubDate>Tue, 08 Dec 2026 19:47:50 +0000</pubDate>
+      <sparkle:version>202612081945</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Apps switcher: open any SRG+ app from the sidebar, or press ⇧⌘A.
+- Live Sites card: a site beyond your SRG+ Connect plan shows "Not in Plan" and stays a preview; owners and admins can add it to the plan.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-sites-macos/releases/latest/download/SRG-Plus-Sites.dmg" type="application/octet-stream" sparkle:edSignature="jmyB7jYQDuMLwbrHfUP+BM+wt5Odryd0zlaWdU13W8yZ7dfVCOrN9YmXsSDojPWxcQPTFmY0NPgwTfOwvlsuAQ==" length="7996019" />
+    </item>
+    <item>
       <title>1.0 (202612030600)</title>
       <pubDate>Thu, 03 Dec 2026 06:03:08 +0000</pubDate>
       <sparkle:version>202612030600</sparkle:version>
